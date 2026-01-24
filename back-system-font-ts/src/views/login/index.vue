@@ -1,8 +1,7 @@
 <template>
 	<div class="common-layout">
 		<el-container>
-      <div style='background:	#FAFAD2;display:flex;height:48px;justify-content: center;align-items: center;color:		#696969'>测试账号：123666 密码：w123666 毕设项目/前端辅导：w337674757</div>
-      <!-- <div style='background:		#AFEEEE;display:flex;height:48px;justify-content: center;align-items: center;color:		#696969'></div> -->
+      <!-- 顶部提示栏已移除 -->
 			<el-header class="header-wrapped">
 				<div class="header-content">
 					<h3>通用后台管理系统</h3>
@@ -59,11 +58,7 @@
 			<el-footer class="footer-wrapped">
 				<div class="footer-content">
 					<div class="title">
-						<span>网络工程师</span> |
-						<span>全栈工程师</span> |
-						<span>阿里云社区博客专家</span> |
-            <span>CSND百万访问博主</span> |
-            <span>清华大学出版社签约作家</span>
+						<span>企业级后台管理系统</span>
 					</div>
 				</div>
 			</el-footer>

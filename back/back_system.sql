@@ -187,11 +187,11 @@ INSERT INTO `setting` VALUES ('3', 'swiper3', 'http://127.0.0.1:3007/upload/logo
 INSERT INTO `setting` VALUES ('4', 'swiper4', 'http://127.0.0.1:3007/upload/logo4.jpg', null);
 INSERT INTO `setting` VALUES ('5', 'swiper5', 'http://127.0.0.1:3007/upload/logo5.jpg', null);
 INSERT INTO `setting` VALUES ('6', 'swiper6', 'http://127.0.0.1:3007/upload/logo6.jpg', null);
-INSERT INTO `setting` VALUES ('7', '公司名称', '广东省梅州市兴宁市', null);
-INSERT INTO `setting` VALUES ('8', '公司介绍', null, '<p>欢迎关注前端小王hs</p>');
-INSERT INTO `setting` VALUES ('9', '公司架构', null, '<p>前端小王hs</p>');
-INSERT INTO `setting` VALUES ('10', '公司战略', null, '<p>前端小王hs是清华大学出版社签约作者</p>');
-INSERT INTO `setting` VALUES ('11', '公司高层', null, '<p>敬请期待小王hs的nest+uniapp项目</p>');
+INSERT INTO `setting` VALUES ('7', '公司名称', '示例科技有限公司', null);
+INSERT INTO `setting` VALUES ('8', '公司介绍', null, '<p>企业级后台管理系统</p>');
+INSERT INTO `setting` VALUES ('9', '公司架构', null, '<p>技术部、产品部、运营部</p>');
+INSERT INTO `setting` VALUES ('10', '公司战略', null, '<p>致力于提供高效的企业管理解决方案</p>');
+INSERT INTO `setting` VALUES ('11', '公司高层', null, '<p>管理团队</p>');
 INSERT INTO `setting` VALUES ('12', '部门设置', '[\"总裁办\",\"组织部\"]', null);
 INSERT INTO `setting` VALUES ('13', '产品设置', '[\"食品类\"]', null);
 
